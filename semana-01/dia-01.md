@@ -1,0 +1,1 @@
+Prepare mi entorno de trabajo con uv python, ruff, me toomo todo como mens de 10 minutos
