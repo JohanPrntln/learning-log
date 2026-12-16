@@ -1,0 +1,1 @@
+Aqui me di cuenta que no recuerdo mucho de python asi que solo estudie ingles
