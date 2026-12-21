@@ -1,5 +1,5 @@
-<<<<<<< HEAD
+
 Mi meta: conseguir trabajo
-=======
+
 Mi meta: AI Engineer
->>>>>>> prueba-rama
+
