@@ -14,3 +14,8 @@ Hoy vi 3 diferentes errores que pueden pasar a la hora de imprimir con print
 
     Este error nos dice que solo se pueden concatenar string con string no con integer, en el siguiente ejemplo se ve como se trata de imprimir una suma entre un string y un integer:
     print("Edad: " + 25)
+
+
+---------------
+
+The video of today was about microplastic, They were talking what was the foods more affected for the microplastics, the food more affected is the marine beacuse the microplastics be in the sea and the marine life live with microplastics
