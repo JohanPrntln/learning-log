@@ -1,0 +1,6 @@
+print("Johan")
+print("Pereira")
+print("Desarrollador de software")
+print("Mi meta: Ser un AI engineer")
+print("\n")
+print("Johan\nPereira\nDesarrollador de software\nMi meta: Ser un AI engineer")
