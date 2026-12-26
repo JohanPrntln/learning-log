@@ -1,0 +1,6 @@
+nombre = input("¿Como te llamas? ")
+ciudad = input("¿De qué ciudad eres? ")
+print("Hola", nombre)
+print(f"{nombre} vive en la ciudad de {ciudad}")
+edad = int(input("¿Cuántos años tienes?"))
+print("El proximo año tendras, ", edad + 1)

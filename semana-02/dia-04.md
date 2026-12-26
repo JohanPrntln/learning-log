@@ -1,0 +1,1 @@
+Today I did some exercises about input, I learned how pick the user's data like name, age, price, etc. I learned how do a casting, convert a string to int, and I did some exercises like addition and multiplication.
